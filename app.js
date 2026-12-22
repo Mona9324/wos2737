@@ -2,7 +2,7 @@ window.currentBuff = "monday";
 window.selectedSlot = null;
 window.allSlotsData = {};
 window.MY_BOOKING_KEY = "svs_my_booking_info";
-window.currentLang = localStorag.getItem("svs_lang") || "en"; 
+window.currentLang = localStorage.getItem("svs_lang") || "en"; 
 
 window.bookingSettings = { 
     baseDate: "2026-05-23T21:00:00", 
