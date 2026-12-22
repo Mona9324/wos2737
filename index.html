@@ -104,9 +104,13 @@
                         <select id="filterStatus" onchange="window.renderAll()">
                             <option value="all" id="opt-all">All</option>
                             <option value="mine" id="opt-mine">My Booking</option>
-                            <option value="ZTP">ZTP</option>
                             <option value="ZYZ">ZYZ</option>
+                            <option value="zyZ">zyZ</option>
                             <option value="BUG">BUG</option>
+                            <option value="bug">bug</option>
+                            <option value="ZTP">ZTP</option>
+                            <option value="ZT2">ZT2</option>
+                            <option value="evp">evp</option>
                         </select>
                         <button type="button" class="btn-reset" id="btn-copy-txt" onclick="window.copyTodayList()">Copy List</button>
                     </div>
@@ -123,7 +127,7 @@
                 </svg>
                 <img src="creator-dino.png" alt="Creator" class="creatorAvatar" onclick="window.handleAdminAccess()" />
             </div>
-            <div class="creatorCredit">[ZTP] Mona (X:709 Y:445)</div>
+            <div class="creatorCredit">[ZTP] Mona (X:697 Y:445)</div>
             
             <div id="myConfirmedSection" class="confirmedSection" style="display: none;">
                 <div class="confirmedHeader" id="confirmed-header-txt">👑 My Confirmed Buffs</div>
@@ -286,7 +290,6 @@
                 </div>
             </div>
 
-            <!-- [UI 대청소] 불필요한 전체 마감 삭제, 전체 오픈 1개 + 요일별 개별 마감 3개 구조 -->
             <div class="adminSection">
                 <p id="adm-schedule-title" style="margin-bottom: 10px;">Auto Schedule</p>
                 <div style="font-size:11px; margin-bottom:10px;">
