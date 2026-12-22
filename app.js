@@ -35,7 +35,7 @@ window.langPack = {
         addTitle: "새 예약 추가", confirmBtn: "확정", closeBtn: "닫기", statusTitle: "예약 현황", 
         cancelLabel: "취소용 비밀번호", cancelBtn: "예약 취소", addBookingBtn: "예약 수정", 
         closedAlert: "예약 마감되었습니다.", speedUnit: "일", 
-        pAlliance: "연맹 (ZYZ, BUG, ZTP 등)", pNickname: "닉네임", pId: "플레이어 ID (9자리)", pSpeed: "가속 일수", pPass: "예약취소를 위한 비밀번호 (아무거나)", 
+        pAlliance: "연맹 (ZYZ, zyZ, BUG, bug, ZTP, ZT2, evp 등)", pNickname: "닉네임", pId: "플레이어 ID (9자리)", pSpeed: "가속 일수", pPass: "예약취소를 위한 비밀번호 (아무거나)", 
         editBtn: "수정", cancelBtnSmall: "취소", delBtn: "삭제", slotOpenBtn: "🔓 예약 열기", slotCloseBtn: "🔒 예약 마감", 
         errFill: "비밀번호 칸에 비밀번호를 먼저 입력해주세요.", errWrongPass: "비밀번호가 올바르지 않습니다.", 
         errNoRes: "삭제할 예약 데이터를 찾을 수 없습니다.", errFillAll: "모든 항목을 입력해야 합니다.", 
@@ -60,7 +60,7 @@ window.langPack = {
         addTitle: "New Booking", confirmBtn: "Confirm", closeBtn: "Close", statusTitle: "Booking Status", 
         cancelLabel: "Cancellation Password", cancelBtn: "Cancel Booking", addBookingBtn: "Modify Booking", 
         closedAlert: "Reservation Closed.", speedUnit: "d", 
-        pAlliance: "Alliance (ZYZ, BUG, ZTP etc)", pNickname: "Nickname", pId: "Player ID (9 digits)", pSpeed: "Speed-up Days", pPass: "Password for cancellation (Any password)", 
+        pAlliance: "Alliance (ZYZ, zyZ, BUG, bug, ZTP, ZT2, evp etc)", pNickname: "Nickname", pId: "Player ID (9 digits)", pSpeed: "Speed-up Days", pPass: "Password for cancellation (Any password)", 
         editBtn: "Edit", cancelBtnSmall: "Cancel", delBtn: "Delete", slotOpenBtn: "🔓 Open", slotCloseBtn: "🔒 Close", 
         errFill: "Please enter your password first.", errWrongPass: "Wrong password.", errNoRes: "Reservation not found.", errFillAll: "Please fill all fields.", errIdDigit: "ID must be exactly 9 digits.", promptEdit: "Enter new speed-up days:", errNan: "Invalid number.", promptDelete: "Are you sure?", 
         promptClear: "Delete all booking data?<br />(This action will be logged)", 
@@ -78,7 +78,7 @@ window.langPack = {
         curvedTxt: "预约网站使用费是 Mona的岛 💚+1", confirmedHeader: "👑 我的确定的增益时间", 
         mon: "星期一 (研究)", tue: "星期二 (建筑)", thu: "星期四 (训练)", mondayShort: "星期一", tuesdayShort: "星期二", thursdayShort: "星期四", optAll: "全部", optMine: "我的预约", openAvailable: "✅ 开放预约", openClosed: "🔒 预约截止", pers: "人", noRes: "预约开放", addTitle: "添加新预约", confirmBtn: "确定", closeBtn: "关闭", statusTitle: "预约状态", 
         cancelLabel: "取消专用密码", cancelBtn: "取消预约", addBookingBtn: "修改预约", 
-        closedAlert: "预约已截止。", speedUnit: "天", pAlliance: "联盟 (ZYZ, BUG, ZTP 等)", pNickname: "游戏昵称", pId: "玩家 ID (9位数字)", pSpeed: "加速天数", pPass: "用于取消的密码 (任意输入)", 
+        closedAlert: "预约已截止。", speedUnit: "天", pAlliance: "联盟 (ZYZ, zyZ, BUG, bug, ZTP, ZT2, evp 等)", pNickname: "游戏昵称", pId: "玩家 ID (9位数字)", pSpeed: "加速天数", pPass: "用于取消的密码 (任意输入)", 
         editBtn: "修改", cancelBtnSmall: "取消", delBtn: "删除", slotOpenBtn: "🔓 开放", slotCloseBtn: "🔒 关闭", errFill: "请先在下方输入您的密码。", errWrongPass: "密码错误。", errNoRes: "找不到预约数据。", errFillAll: "必须填写所有字段。", errIdDigit: "玩家ID必须为9位数字。", promptEdit: "请输入新的加速天数（仅限数字）:", errNan: "只能输入数字格式。", promptDelete: "确定要删除吗？", promptClear: "确定要删除所有预约数据吗？<br />（此操作将被记录）", btnAdminDel: "🚨 删除所有预约", promptSaved: "已保存！",
         admTitle: "👑 管理员系统", admBase: "设置基准日期", admSave: "保存", admManual: "手动预约控制", admVis: "加速可见性控制", admLimits: "最低加速条件调整", admAuto: "自动时间设置", admSaveSched: "保存时间表", admExcel: "导出Excel", admClose: "关闭",
         copyList: "复制名单", copySuccess: "今日预约名单已复制到剪贴板！", enableNoti: "🔔 开启提醒", notiSuccess: "提醒已启用！我们将在预约前10分钟通知您。", statsTitle: "📊 联盟预约统计",
@@ -93,7 +93,7 @@ window.langPack = {
         curvedTxt: "Frais d'utilisation du site : L'île de Mona 💚+1", confirmedHeader: "👑 Mes Buffs Confirmés", 
         mon: "Lundi (Recherche)", tue: "Mardi (Construction)", thu: "Jeudi (Entraînement)", mondayShort: "Lundi", tuesdayShort: "Mardi", thursdayShort: "Jeudi", optAll: "Tout", optMine: "Mes Réservations", openAvailable: "✅ Réservation Ouverte", openClosed: "🔒 Réservation Fermée", pers: "Pers.", noRes: "Disponible", addTitle: "Nouvelle Réservation", confirmBtn: "Confirmer", closeBtn: "Fermer", statusTitle: "Statut de Réservation", 
         cancelLabel: "Mot de passe d'annulation", cancelBtn: "Annuler la réservation", addBookingBtn: "Modifier la réservation", 
-        closedAlert: "Réservation fermée.", speedUnit: "j", pAlliance: "Alliance (ZYZ, BUG, ZTP etc)", pNickname: "Beta", pId: "ID Joueur (9 chiffres)", pSpeed: "Jours d'accélération", pPass: "Mot de passe d'annulation (N'importe lequel)", 
+        closedAlert: "Réservation fermée.", speedUnit: "j", pAlliance: "Alliance (ZYZ, zyZ, BUG, bug, ZTP, ZT2, evp)", pNickname: "Beta", pId: "ID Joueur (9 chiffres)", pSpeed: "Jours d'accélération", pPass: "Mot de passe d'annulation (N'importe lequel)", 
         editBtn: "Modifier", cancelBtnSmall: "Annuler", delBtn: "Supprimer", slotOpenBtn: "🔓 Ouvrir", slotCloseBtn: "🔒 Fermer", errFill: "Saisissez votre mot de passe.", errWrongPass: "Mot de passe incorrect.", errNoRes: "Réservation introuvable.", errFillAll: "Veuillez remplir tous les champs.", errIdDigit: "L'identifiant doit comporter 9 chiffres.", promptEdit: "Modifier:", errNan: "Invalide.", promptDelete: "Supprimer ?", promptClear: "Effacer toutes les réservations ?<br />(Cette action sera enregistrée)", btnAdminDel: "🚨 Supprimer tout", promptSaved: "Enregistré !",
         admTitle: "👑 Système d'administration", admBase: "Définir la date", admSave: "Enregistrer", admManual: "Contrôle manuel", admVis: "Visibilité des accélérations", admLimits: "Limites dynamiques", admAuto: "Planification", admSaveSched: "Sauvegarder", admExcel: "Exporter Excel", admClose: "Fermer",
         copyList: "Copier", copySuccess: "La liste a été copiée !", enableNoti: "🔔 Activer l'alerte", notiSuccess: "Alertes activées ! (10 min avant)", statsTitle: "📊 Stats d'Alliance",
@@ -108,7 +108,7 @@ window.langPack = {
         curvedTxt: "予約サイトの利用料は : Monaの島 💚+1", confirmedHeader: "👑 確定した大統領バフ時間", 
         mon: "月曜日 (研究)", tue: "火曜日 (建設)", thu: "木曜日 (訓練)", mondayShort: "月曜日", tuesdayShort: "火曜日", thursdayShort: "木曜日", optAll: "すべて", optMine: "自分の予約", openAvailable: "✅ 予約受付中", openClosed: "🔒 予約終了", pers: "人", noRes: "予約可能", addTitle: "新規予約追加", confirmBtn: "確定", closeBtn: "閉じる", statusTitle: "予約状況", 
         cancelLabel: "キャンセル用パスワード", cancelBtn: "予約取消", addBookingBtn: "予約修正", 
-        closedAlert: "締め切られました。", speedUnit: "日", pAlliance: "同盟 (ZYZ, BUG, ZTP)", pNickname: "名前", pId: "プレイヤーID", pSpeed: "加速日数", pPass: "キャンセル用パスワード (何でもOK)", 
+        closedAlert: "締め切られました。", speedUnit: "日", pAlliance: "同盟 (ZYZ, zyZ, BUG, bug, ZTP, ZT2, evp)", pNickname: "名前", pId: "プレイヤーID", pSpeed: "加速日数", pPass: "キャンセル用パスワード (何でもOK)", 
         editBtn: "修正", cancelBtnSmall: "取消", delBtn: "削除", slotOpenBtn: "🔓 開く", slotCloseBtn: "🔒 閉じる", errFill: "パスワードを入力してください。", errWrongPass: "パスワードが間違っています。", errNoRes: "予約データが見つかりません。", errFillAll: "すべて入力。", errIdDigit: "プレイヤーIDは9桁の数字。", promptEdit: "修正:", errNan: "不正。", promptDelete: "削除？", promptClear: "すべての予約データを削除しますか？<br />（この操作はログに記録されます）", btnAdminDel: "🚨 全ての予約を削除", promptSaved: "保存されました！",
         admTitle: "👑 管理者システム", admBase: "基準日の設定", admSave: "保存", admManual: "手動予約制御", admVis: "加速表示制御", admLimits: "最小加速条件調整", admAuto: "自動スケジュール", admSaveSched: "スケジュール保存", admExcel: "Excel抽出", admClose: "閉じる",
         copyList: "リストをコピー", copySuccess: "予約リストをクリップボードにコピーしました！", enableNoti: "🔔 通知をオンにする", notiSuccess: "通知が有効になりました！予約の10分前にお知らせします。", statsTitle: "📊 同盟別予約統計",
@@ -123,7 +123,7 @@ window.langPack = {
         curvedTxt: "Biaya penggunaan Pulau Mona 💚+1", confirmedHeader: "👑 Buff Saya", 
         mon: "Senin (Riset)", tue: "Selasa (Konstruksi)", thu: "Kamis (Pelatihan)", mondayShort: "Senin", tuesdayShort: "Selasa", thursdayShort: "Kamis", optAll: "Semua", optMine: "Pesanan Saya", openAvailable: "✅ Buka", openClosed: "🔒 Tutup", pers: "Orang", noRes: "Tersedia", addTitle: "Tambah Pesanan", confirmBtn: "Konfirmasi", closeBtn: "Tutup", statusTitle: "Status", 
         cancelLabel: "Kata Sandi Pembatalan", cancelBtn: "Batalkan Pesanan", addBookingBtn: "Ubah Pesanan", 
-        closedAlert: "Ditutup.", speedUnit: "hari", pAlliance: "Aliansi (ZYZ, BUG, ZTP etc)", pNickname: "Nama Pengguna", pId: "Player ID (9 digit)", pSpeed: "Speed-up Hari", pPass: "Kata sandi pembatalan (Bebas)", 
+        closedAlert: "Ditutup.", speedUnit: "hari", pAlliance: "Aliansi (ZYZ, zyZ, BUG, bug, ZTP, ZT2, evp)", pNickname: "Nama Pengguna", pId: "Player ID (9 digit)", pSpeed: "Speed-up Hari", pPass: "Kata sandi pembatalan (Bebas)", 
         editBtn: "Ubah", cancelBtnSmall: "Batal", delBtn: "Hapus", slotOpenBtn: "🔓 Buka", slotCloseBtn: "🔒 Tutup", errFill: "Masukkan kata sandi.", errWrongPass: "Salah.", errNoRes: "Tidak ditemukan.", errFillAll: "Harus diisi.", errIdDigit: "ID harus 9 digit.", promptEdit: "Ubah:", errNan: "Harus angka.", promptDelete: "Hapus?", promptClear: "Hapus semua data pesanan?<br />(Tindakan ini akan dicatat)", btnAdminDel: "🚨 Hapus Semua Pesanan", promptSaved: "Tersimpan!",
         admTitle: "👑 Sistem Admin", admBase: "Atur Tanggal Dasar", admSave: "Simpan", admManual: "Kontrol Pesanan Manual", admVis: "Visibilitas Speed-up", admLimits: "Batas Speed-up Dinamis", admAuto: "Jadwal Otomatis", admSaveSched: "Simpan Jadwal", admExcel: "Ekspor Excel", admClose: "Tutup",
         copyList: "Salin Daftar", copySuccess: "Daftar berhasil disalin!", enableNoti: "🔔 Aktifkan Peringatan", notiSuccess: "Peringatan diaktifkan! (10 menit sebelum)", statsTitle: "📊 Statistik Aliansi",
@@ -138,7 +138,7 @@ window.langPack = {
         curvedTxt: "Mona'nın Adası 💚+1", confirmedHeader: "👑 Onaylanmış Bufflarım", 
         mon: "Pazartesi (Araştırma)", tue: "Salı (İnşaat)", thu: "Perşembe (Eğitim)", mondayShort: "Pazartesi", tuesdayShort: "Salı", thursdayShort: "Perşembe", optAll: "Tümü", optMine: "Rezervasyonum", openAvailable: "✅ Açık", openClosed: "🔒 Kapalı", pers: "Kişi", noRes: "Müsait", addTitle: "Yeni Rezervasyon", confirmBtn: "Onayla", closeBtn: "Kapat", statusTitle: "Durum", 
         cancelLabel: "İptal Şifresi", cancelBtn: "Rezervasyonu İptal Et", addBookingBtn: "Rezervasyonu Düzenle", 
-        closedAlert: "Kapandı.", speedUnit: "g", pAlliance: "İttifak (ZYZ, BUG, ZTP vb.)", pNickname: "Kullanıcı Adı", pId: "Oyuncu ID", pSpeed: "Hızlandırma", pPass: "İptal Şifresi (Herhangi biri)", 
+        closedAlert: "Kapandı.", speedUnit: "g", pAlliance: "İttifak (ZYZ, zyZ, BUG, bug, ZTP, ZT2, evp)", pNickname: "Kullanıcı Adı", pId: "Oyuncu ID", pSpeed: "Hızlandırma", pPass: "İptal Şifresi (Herhangi biri)", 
         editBtn: "Düzenle", cancelBtnSmall: "İptal", delBtn: "Sil", slotOpenBtn: "🔓 Aç", slotCloseBtn: "🔒 Kapat", errFill: "Şifre giriniz.", errWrongPass: "Yanlış.", errNoRes: "Bulunamadı.", errFillAll: "Doldurunuz.", errIdDigit: "ID 9 haneli olmalıdır.", promptEdit: "Düzenle:", errNan: "Geçersiz.", promptDelete: "Sil?", promptClear: "Tüm rezervasyon verilerini sil?<br />(Bu işlem kaydedilecektir)", btnAdminDel: "🚨 Tüm Rezervasyonları Sil", promptSaved: "Kaydedildi!",
         admTitle: "👑 Yönetici Paneli", admBase: "Tarihi Ayarla", admSave: "Kaydet", admManual: "Manuel Rezervasyon Kontrolü", admVis: "Hızlandırma Görünürlüğü", admLimits: "Dinamik Hız Sınırları", admAuto: "Otomatik Planlama", admSaveSched: "Programı Kaydet", admExcel: "Excel Aktar", admClose: "Kapat",
         copyList: "Listeyi Kopyala", copySuccess: "Liste kopyalandı!", enableNoti: "🔔 Bildirimleri Aç", notiSuccess: "Bildirimler etkinleştirildi! (10 dk kala)", statsTitle: "📊 İttifak İstatistikleri",
@@ -153,7 +153,7 @@ window.langPack = {
         curvedTxt: "جزيرة منى 💚+1", confirmedHeader: "👑 حجوزاتي المؤكدة", 
         mon: "الاثنين (البحث)", tue: "الثلاثاء (البناء)", thu: "الخميس (التدريب)", mondayShort: "الاثنين", tuesdayShort: "الثلاثاء", thursdayShort: "الخميس", optAll: "الكل", optMine: "حجوزاتي", openAvailable: "✅ مفتوح", openClosed: "🔒 مغلق", pers: "أشخاص", noRes: "متاح", addTitle: "حجز جديد", confirmBtn: "تأكيد", closeBtn: "إغلاق", statusTitle: "الحالة", 
         cancelLabel: "كلمة مرور الإلغاء", cancelBtn: "إلغاء الحجز", addBookingBtn: "تعديل الحجز", 
-        closedAlert: "مغلق.", speedUnit: "ي", pAlliance: "التحالف (ZYZ, BUG, ZTP إلخ)", pNickname: "الاسم", pId: "معرف اللاعب", pSpeed: "أيام التسريع", pPass: "كلمة مرور الإلغاء (أي كلمة)", 
+        closedAlert: "مغلق.", speedUnit: "ي", pAlliance: "التحالف (ZYZ, zyZ, BUG, bug, ZTP, ZT2, evp)", pNickname: "الاسم", pId: "معرف اللاعب", pSpeed: "أيام التسريع", pPass: "كلمة مرور الإلغاء (أي كلمة)", 
         editBtn: "تعديل", cancelBtnSmall: "إلغاء", delBtn: "حذف", slotOpenBtn: "🔓 فتح", slotCloseBtn: "🔒 إغلاق", errFill: "أدخل كلمة المرور.", errWrongPass: "خطأ.", errNoRes: "غير موجود.", errFillAll: "مطلوب.", errIdDigit: "يجب 9 أرقام.", promptEdit: "تعديل:", errNan: "غير صحيح.", promptDelete: "حذف؟", promptClear: "هل أنت متأكد من حذف جميع بيانات الحجز؟<br />(سيتم تسجيل هذا الإجراء)", btnAdminDel: "🚨 حذف جميع الحجوزات", promptSaved: "تم!",
         admTitle: "👑 نظام المشرف", admBase: "تعيين التاريخ الأساسي", admSave: "حفظ", admManual: "التحكم اليدوي في الحجز", admVis: "التحكم في رؤية التسريع", admLimits: "تعديل شروط الحد الأدنى", admAuto: "الجدولة التلقائية", admSaveSched: "حفظ الجدول", admExcel: "تصدير إكسل", admClose: "إغلاق",
         copyList: "نسخ القائمة", copySuccess: "تم نسخ القائمة!", enableNoti: "🔔 تفعيل التنبيه", notiSuccess: "تم التفعيل!", statsTitle: "📊 إحصائيات التحالف",
@@ -261,12 +261,12 @@ window.copyTodayList = function() {
             if (filter === "mine") {
                 filteredAttendees = attendees.filter(function(a) { return window.normalizeText(a.player) === myName; });
             } else if (filter !== "all") {
-                filteredAttendees = attendees.filter(function(a) { return String(a.alliance || "").toUpperCase().trim() === filter; });
+                filteredAttendees = attendees.filter(function(a) { return String(a.alliance || "").trim() === filter; });
             }
             
             if (filteredAttendees.length > 0) {
                 hasData = true;
-                var playerNames = filteredAttendees.map(function(a) { return "[" + String(a.alliance).toUpperCase() + "] " + a.player; }).join(", ");
+                var playerNames = filteredAttendees.map(function(a) { return "[" + String(a.alliance || "").trim() + "] " + a.player; }).join(", ");
                 text += "- " + startId + " UTC : " + playerNames + "\n";
             }
         }
@@ -342,7 +342,7 @@ window.renderStats = function() {
     Object.keys(window.allSlotsData).forEach(function(slotId) {
         var attendees = window.allSlotsData[slotId].attendees || [];
         attendees.forEach(function(a) {
-            var ally = String(a.alliance || "Unknown").toUpperCase().trim();
+            var ally = String(a.alliance || "Unknown").trim();
             counts[ally] = (counts[ally] || 0) + 1;
             total++;
         });
@@ -618,7 +618,7 @@ window.renderAll = function() {
                 if (filter === "mine") {
                     if (!attendees.some(function(a) { return window.normalizeText(a.player) === myName; })) continue;
                 } else {
-                    if (!attendees.some(function(a) { return String(a.alliance || "").toUpperCase().trim() === filter; })) continue;
+                    if (!attendees.some(function(a) { return String(a.alliance || "").trim() === filter; })) continue;
                 }
             }
             
@@ -646,7 +646,7 @@ window.renderAll = function() {
             var displayList = attendees.slice();
             var listHtml = displayList.slice(0,1).map(function(a) { 
                 var speedText = showSpeeds ? " (" + a.daysSaved + p.speedUnit + ")" : "";
-                var formattedAlly = String(a.alliance).toUpperCase();
+                var formattedAlly = String(a.alliance || "").trim();
                 return "<div class='miniItem' style='font-size:15px; font-weight:800; padding:6px 0; justify-content:center; color:#2d3748;'><span>[" + formattedAlly + "] " + a.player + speedText + "</span></div>"; 
             }).join('');
             
@@ -779,7 +779,6 @@ window.toggleSpeedLimitEnforce = function() {
     });
 };
 
-// [글로벌 마감의 잔재를 완전히 지웠습니다]
 window.fillAdminInputs = function() { 
     if (!window.bookingSettings) return; 
     var bDate = window.splitDateTime(window.bookingSettings.baseDate || "2026-05-23T21:00");
@@ -920,7 +919,7 @@ window.openReservedModal = function(id) {
             };
             textSpan.appendChild(starBtn);
             
-            var nameNode = document.createTextNode("[" + String(a.alliance).toUpperCase() + "] " + a.player);
+            var nameNode = document.createTextNode("[" + String(a.alliance || "").trim() + "] " + a.player);
             textSpan.appendChild(nameNode);
             
             var speedSpan = document.createElement("span");
@@ -1103,7 +1102,7 @@ window.exportAllCSV = function() {
                             rows.push({
                                 "Day": day.toUpperCase(),
                                 "Time(UTC)": startId + " UTC",
-                                "Alliance": "[" + String(a.alliance).toUpperCase() + "]",
+                                "Alliance": "[" + String(a.alliance || "").trim() + "]",
                                 "Nickname": a.player,
                                 "PlayerID": "(" + a.playerId + ")",
                                 "SpeedDays": a.daysSaved
@@ -1138,7 +1137,7 @@ window.getSlotInfoStr = function(slotId) {
 
 window.confirmBooking = function() {
     var p = window.langPack[window.currentLang] || window.langPack['en'];
-    var a = document.getElementById("alliance").value, nickname = document.getElementById("player").value, idNum = document.getElementById("playerId").value, d = document.getElementById("daysSaved").value, pass = document.getElementById("cancelKey").value;
+    var a = document.getElementById("alliance").value.trim(), nickname = document.getElementById("player").value, idNum = document.getElementById("playerId").value, d = document.getElementById("daysSaved").value, pass = document.getElementById("cancelKey").value;
     
     if(!a || !nickname || !idNum || !d || !pass) return window.openCustomAlert(p.errFillAll);
     if(idNum.length !== 9) return window.openCustomAlert(p.errIdDigit);
@@ -1197,8 +1196,8 @@ window.confirmBooking = function() {
     window.db.collection("slots").doc(window.selectedSlot).set({ attendees: unionFn(newEntry) }, {merge: true}).then(function() { 
         localStorage.setItem(window.MY_BOOKING_KEY, JSON.stringify({ alliance: a, player: nickname, playerId: idNum, cancelKey: pass })); 
         if (!localStorage.getItem("starred_player")) {
-    localStorage.setItem("starred_player", window.normalizeText(nickname));
-}
+            localStorage.setItem("starred_player", window.normalizeText(nickname));
+        }
         
         // [유저 활동 기록 추가]
         window.addAdminLog("🟢 [예약 등록] " + nickname + " (" + idNum + ") -> " + window.getSlotInfoStr(window.selectedSlot));
