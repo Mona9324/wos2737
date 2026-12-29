@@ -239,7 +239,6 @@ window.getMyPlayerName = function() {
     return m ? window.normalizeText(JSON.parse(m).player) : "";
 };
 
-// [명단 복사 텍스트 정리]
 window.copyTodayList = function() {
     var filter = document.getElementById("filterStatus").value;
     var filterText = "";
@@ -510,20 +509,26 @@ window.applyLanguagePack = function() {
 
 window.isTabActuallyOpen = function(day) { 
     if (!window.bookingSettings || !window.bookingSettings.tabs || !window.bookingSettings.tabs[day]) return true; 
-    var s = window.bookingSettings.tabs[day], now = new Date(); 
+    var s = window.bookingSettings.tabs[day];
+    var now = new Date(); 
+
     if (s.forceClosed === true) return false;
     if (s.forceOpen === true) return true;
-    if (!s.isOpen) return false; 
-    
-    if (window.bookingSettings.globalOpenTime && now < new Date(window.bookingSettings.globalOpenTime)) return false; 
-    
-    var cTime = window.bookingSettings.closeTimes ? window.bookingSettings.closeTimes[day] : null;
-    if (cTime && now > new Date(cTime)) return false;
 
-    return true; 
+    if (window.bookingSettings.globalOpenTime) {
+        var openAt = new Date(window.bookingSettings.globalOpenTime);
+        if (!isNaN(openAt.getTime()) && now < openAt) return false;
+    }
+
+    var cTime = window.bookingSettings.closeTimes ? window.bookingSettings.closeTimes[day] : null;
+    if (cTime) {
+        var closeAt = new Date(cTime);
+        if (!isNaN(closeAt.getTime()) && now > closeAt) return false;
+    }
+
+    return s.isOpen !== false; 
 };
 
-// [로그 증발 방지] 트랜잭션을 적용하여 다수가 동시에 조작해도 안전하게 순차 기록됩니다.
 window.addAdminLog = function(msg) {
     if(!window.db) return;
     var now = new Date();
@@ -1199,7 +1204,6 @@ window.confirmBooking = function() {
             localStorage.setItem("starred_player", window.normalizeText(nickname));
         }
         
-        // [유저 활동 기록 추가]
         window.addAdminLog("🟢 [예약 등록] " + nickname + " (" + idNum + ") -> " + window.getSlotInfoStr(window.selectedSlot));
         
         window.closeModal(); 
@@ -1228,7 +1232,6 @@ window.editSpecificBooking = function() {
             target.daysSaved = Number(newDays);
             
             ref.update({ attendees: list }).then(function() { 
-                // [유저 활동 기록 추가]
                 window.addAdminLog("🟡 [유저 가속수정] " + target.player + " (" + oldDays + "일->" + newDays + "일) -> " + window.getSlotInfoStr(slotId));
                 window.openReservedModal(slotId); 
                 window.renderAll(); 
@@ -1279,7 +1282,6 @@ window.confirmCancelAll = function() {
         var updatedList = list.filter(function(a) { return a.passwordHash !== window.simpleHash(pass); });
         
         ref.update({ attendees: updatedList }).then(function() { 
-            // [유저 활동 기록 추가]
             window.addAdminLog("🔴 [유저 직접취소] " + targetPlayer + " -> " + window.getSlotInfoStr(window.selectedSlot));
             window.closeReservedModal(); 
             window.renderAll(); 
@@ -1287,7 +1289,6 @@ window.confirmCancelAll = function() {
     });
 };
 
-// [스케줄 저장 무한 리셋 버그 완벽 패치]
 window.saveAutoSchedule = function() { 
     if(!window.db) return; 
     
